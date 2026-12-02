@@ -1,12 +1,12 @@
 {
-    "version": "26.11.2.1222",
+    "version": "26.11.2.1265",
     "description": "The web browser from Yandex. Yandex Browser is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.",
     "homepage": "https://browser.yandex.com/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://download.cdn.yandex.net/browser/update/26_11_2_1222_122534_w_b_r/beta-custo-int.exe",
-            "hash": "4f151049b433902d0bbd0889a98d6e478c2cd7cb8ddfd1113cc43360355d6724"
+            "url": "https://download.cdn.yandex.net/browser/update/26_11_2_1265_123258_w_b_r/beta-custo-int.exe",
+            "hash": "49e57b0fae4f8ab9c09dd526ef2923b18cd0e289919010848146fb2d6ab6ca40"
         }
     },
     "installer": {
