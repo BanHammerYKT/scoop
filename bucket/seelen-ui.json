@@ -1,12 +1,12 @@
 {
-    "version": "2.8.11",
+    "version": "2.8.12",
     "description": "The Fully Customizable Desktop Environment for Windows 10/11.",
     "homepage": "https://github.com/eythaann/Seelen-UI",
     "license": "https://github.com/eythaann/Seelen-UI/blob/master/LICENSE",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11_x64-setup.exe#/dl.7z",
-            "hash": "d580a2a023c39e5801d4391a695c99e1e87a2d6299c7938e55e77c4d2766e5f9"
+            "url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_x64-setup.exe#/dl.7z",
+            "hash": "aadb0c4b30121bc350b649418096003dc973a3c94d6ec34a2c2ff4d2e06a45c1"
         }
     },
     "bin": "seelen-ui.exe",
