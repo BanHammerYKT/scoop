@@ -1,5 +1,5 @@
 {
-    "version": "6.0.0-beta5.2",
+    "version": "6.0.0-beta5.3",
     "description": "An out-of-this-world VoIP solution. A mission-critical voice communication solution",
     "homepage": "https://www.teamspeak.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://files.teamspeak-services.com/pre_releases/client/6.0.0-beta5.2/teamspeak-client.msi",
-            "hash": "875645f727433f5ac9dd1e45f85d1b35ce08e1253192324b35dfbeaa47401534",
+            "url": "https://files.teamspeak-services.com/pre_releases/client/6.0.0-beta5.3/teamspeak-client.msi",
+            "hash": "e591b16ff3cd7a1b7856eac02a532daca86b480fab6562945b48157dcf46a7b7",
             "shortcuts": [
                 [
                     "TeamSpeak.exe",
