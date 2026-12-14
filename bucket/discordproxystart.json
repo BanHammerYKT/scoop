@@ -1,12 +1,12 @@
 {
-    "version": "0.0.15",
+    "version": "0.0.16",
     "description": "Utility that provides proxy for Discord via discord-proxy project.",
     "homepage": "https://github.com/aiqinxuancai/DiscordProxyStart",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aiqinxuancai/DiscordProxyStart/releases/download/v0.0.15/DiscordProxyStart-win-amd64.zip",
-            "hash": "848a21a44e15ed45121517c4d2447496885707914dd49e3f72bb009a35daa78b",
+            "url": "https://github.com/aiqinxuancai/DiscordProxyStart/releases/download/v0.0.16/DiscordProxyStart-win-amd64.zip",
+            "hash": "a96ec44aed89aef93169b20a1971f1eecc9e2ede2be2d451286da8c5cfb990ea",
             "extract_dir": "build"
         }
     },
