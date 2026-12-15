@@ -1,5 +1,5 @@
 {
-    "version": "2026.2.3.5",
+    "version": "2026.3.1.7",
     "description": "The official IDE for Android development, which includes everything you need to build Android apps.",
     "homepage": "https://developer.android.com/studio/preview",
     "license": {
@@ -11,8 +11,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.3.5/android-studio-rabbit3-rc2-windows.zip",
-            "hash": "c0c5c3face3e7302c6026a9594a4d0d56fd408929e293ef623a4a1490b947d3e",
+            "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.3.1.7/android-studio-stingray1-rc1-windows.zip",
+            "hash": "96239cf4cfb2b5488f87407a8027333edd345385d27d34ab44727f2a982e473a",
             "shortcuts": [
                 [
                     "bin\\studio64.exe",
