@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.3",
+    "version": "2026.12.4",
     "homepage": "https://portswigger.net/burp",
     "description": "An application that comes with set of tools used for penetration and security testing of web applications.",
     "license": {
@@ -9,11 +9,11 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.3&type=WindowsX64#/BurpSuite.exe",
+                "https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.4&type=WindowsX64#/BurpSuite.exe",
                 "https://gitlab.com/banhammerykt/patches/-/raw/master/burp-suite-pro.dat"
             ],
             "hash": [
-                "1ed5be070e6d60bb097a9a24a5c4d3a977d16ee11040279594e478c03e12faf7",
+                "8403711d864e6fd73c61d3e4ab99c31bc3a1472ea0d9fdb424a9cff8877d23bb",
                 "b791f6a474eb1263ad33621e2ca5ba5ccb37330f0f5db859f803670fd6919df8"
             ]
         }
