@@ -1,12 +1,12 @@
 {
-    "version": "1.29.11",
+    "version": "1.29.12",
     "description": "TMPlayer is a free, open source, unofficial Telegram media player that plays the videos in your own Telegram chats on Android TV, Fire TV, Android phones, Windows, macOS and Linux, while they are still downloading.",
     "homepage": "https://github.com/dracu-lah/TMPlayer",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dracu-lah/TMPlayer/releases/download/v1.29.11/TMPlayer-1.29.11-windows-x64.msi",
-            "hash": "929692b54175beaf9fa9b59e4ca9bbfb27f046561b3d2bacf9b79c641bf15a75",
+            "url": "https://github.com/dracu-lah/TMPlayer/releases/download/v1.29.12/TMPlayer-1.29.12-windows-x64.msi",
+            "hash": "ac517fb4e9fb0f6d3b5f4223e89c5bec74914f275d8ace95b33f57296674e4d9",
             "shortcuts": [
                 [
                     "TMPlayer.exe",
